@@ -1,0 +1,24 @@
+{
+  "name": "FUTA Countdown & Planner",
+  "short_name": "FUTA Planner",
+  "description": "Premium study countdown and exam prep planner for FUTA students.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f4f3",
+  "theme_color": "#ff3828",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
